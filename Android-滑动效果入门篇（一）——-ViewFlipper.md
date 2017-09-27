@@ -1,0 +1,1 @@
+[Android 滑动效果入门篇（一）—— ViewFlipper ](http://blog.csdn.net/ithomer/article/details/7420567)
